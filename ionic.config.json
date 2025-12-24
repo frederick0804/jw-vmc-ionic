@@ -1,0 +1,7 @@
+{
+  "name": "vida-ministerio",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
