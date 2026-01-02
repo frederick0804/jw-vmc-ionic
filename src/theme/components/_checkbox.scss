@@ -1,0 +1,70 @@
+@use "../utils/colors" as *;
+
+// Checkbox Atom
+.jw-checkbox {
+  --size: 20px;
+  --background: #{$jw-main-color-white};
+  --background-checked: #{$jw-color-purple-7};
+  --border-color: #{$jw-color-purple-7};
+  --border-color-checked: #{$jw-color-purple-7};
+  --checkmark-color: #{$jw-main-color-white};
+  --checkmark-width: 2px;
+  --border-radius: 6px;
+
+  min-width: var(--size);
+  min-height: var(--size);
+
+  &.ion-focused {
+    box-shadow: 0 0 0 3px rgba(113, 87, 153, 0.25);
+    border-radius: var(--border-radius);
+  }
+
+  &.ion-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  // Ensure shadow parts pick up colors
+  &::part(container) {
+    background: var(--background);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+  }
+
+  &.checkbox-checked::part(container) {
+    background: var(--background-checked);
+    border-color: var(--border-color-checked);
+  }
+
+  &::part(mark) {
+    stroke: var(--checkmark-color);
+    stroke-width: var(--checkmark-width);
+  }
+
+  &::part(label) {
+    color: #{$jw-main-color-black};
+  }
+}
+
+// For shadow DOM parts
+:host(.jw-checkbox) {
+  --background: #{$jw-main-color-white};
+  --background-checked: #{$jw-color-purple-7};
+  --border-color: #{$jw-color-purple-7};
+  --border-color-checked: #{$jw-color-purple-7};
+  --checkmark-color: #{$jw-main-color-white};
+  color: #{$jw-main-color-black};
+}
+
+:host(.jw-checkbox.checkbox-checked) .checkbox-icon {
+  background: #{$jw-color-purple-7};
+  border-color: #{$jw-color-purple-7};
+}
+
+:host(.jw-checkbox.checkbox-checked) .checkbox-icon path {
+  stroke: #{$jw-main-color-white};
+}
+
+:host(.jw-checkbox) .checkbox-label {
+  color: #{$jw-main-color-black};
+}

@@ -1,0 +1,28 @@
+@use "../utils/colors" as *;
+
+// Toggle / Input Switch Atom
+.jw-toggle {
+	// MD variables
+	--background: #{$jw-color-gray-3};
+	--background-checked: #{$jw-color-purple-7};
+	--handle-background: #{$jw-main-color-white};
+	--handle-background-checked: #{$jw-main-color-white};
+	--handle-border-radius: 999px;
+	--handle-box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+
+	// iOS track variables
+	--track-background: #{$jw-color-gray-3};
+	--track-background-checked: #{$jw-color-purple-7};
+	--track-border-radius: 999px;
+
+	&.ion-focused {
+		outline: none;
+		box-shadow: 0 0 0 3px rgba(113, 87, 153, 0.25);
+	}
+
+	&.ion-disabled {
+		opacity: 0.6;
+		cursor: not-allowed;
+	}
+}
+

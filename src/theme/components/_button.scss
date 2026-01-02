@@ -1,0 +1,61 @@
+@use "../utils/colors" as *;
+
+// Button Atom - Solid Style (filled)
+.jw-btn-solid {
+  --background: #{$jw-color-purple-7};
+  --color: #{$jw-main-color-white};
+  --border-radius: 10px;
+  --padding-start: 24px;
+  --padding-end: 24px;
+  --box-shadow: 0 8px 20px rgba(113, 87, 153, 0.3);
+  
+  font-weight: 600;
+  text-align: center;
+  text-transform: none;
+  letter-spacing: 0.3px;
+  
+  &:hover {
+    --background: #{$jw-color-purple-6};
+  }
+  
+  &:active {
+    --background: #{$jw-color-purple-8};
+  }
+  
+  &[disabled] {
+    opacity: 0.5;
+  }
+}
+
+// Button Atom - Outline Style (inline/contrario al solid)
+.jw-btn-outline {
+  --background: transparent;
+  --background-hover: rgba(113, 87, 153, 0.08);
+  --background-activated: rgba(113, 87, 153, 0.15);
+  --border-color: #{$jw-color-purple-7};
+  --border-width: 2px;
+  --border-style: solid;
+  --border-radius: 10px;
+  --color: #{$jw-color-purple-7};
+  --padding-start: 24px;
+  --padding-end: 24px;
+  
+  font-weight: 600;
+  text-align: center;
+  text-transform: none;
+  letter-spacing: 0.3px;
+  
+  &:hover {
+    --border-color: #{$jw-color-purple-6};
+    --color: #{$jw-color-purple-6};
+  }
+  
+  &:active {
+    --border-color: #{$jw-color-purple-8};
+    --color: #{$jw-color-purple-8};
+  }
+  
+  &[disabled] {
+    opacity: 0.5;
+  }
+}

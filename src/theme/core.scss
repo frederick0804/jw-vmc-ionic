@@ -1,0 +1,19 @@
+// **************  Core
+// [description] Contiene todos los archivos necesarios para la personalizacion
+// *****
+@use "./utils/index" as utils;
+@use "./base/index" as base;
+
+
+// **************  Layouts
+// [description] Contiene todos los archivos necesarios para la personalizacion de layouts
+// *****
+
+// **************  Components
+//[description] Contiene todos los estilos para los difernentes componentes
+//*****
+@use "./components/index" as components;
+
+
+
+

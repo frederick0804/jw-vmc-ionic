@@ -1,0 +1,92 @@
+<ion-content class="jw-bg">
+  <ion-refresher slot="fixed" (ionRefresh)="doRefresh($event)">
+    <ion-refresher-content pullingText="Desliza para refrescar"></ion-refresher-content>
+  </ion-refresher>
+
+  <ion-grid fixed class="page">
+    <ion-row class="page__head" align-items-center>
+      <ion-col size="12" size-lg="8">
+        <ion-text>
+          <h1 class="title">Participantes</h1>
+          <p class="subtitle">Gestiona los estudiantes de la escuela teocrática</p>
+        </ion-text>
+      </ion-col>
+      <ion-col size="12" size-lg="4" class="head__actions">
+        <ion-button class="jw-btn-solid" expand="block" (click)="addParticipant()">
+          <ion-icon name="add"  slot="start"></ion-icon>
+          Agregar Participante
+        </ion-button>
+      </ion-col>
+      <ion-col size="12">
+        <ion-searchbar
+          class="search"
+          placeholder="Buscar por nombre..."
+          (ionInput)="onSearchChange($event)">
+        </ion-searchbar>
+      </ion-col>
+    </ion-row>
+
+    <!-- Loading and error states -->
+    <div class="state" *ngIf="loading">
+      <ion-spinner></ion-spinner>
+      <ion-text><p>Cargando participantes...</p></ion-text>
+    </div>
+
+    <div class="state error" *ngIf="!loading && errorMsg">
+      <ion-text color="danger"><p>{{ errorMsg }}</p></ion-text>
+    </div>
+
+    <!-- Table content -->
+    <ng-container *ngIf="!loading && !errorMsg">
+      <ion-row class="table table__head" [hidden]="view.length === 0">
+        <ion-col size-md="4">Nombre</ion-col>
+        <ion-col size-md="2">Género</ion-col>
+        <ion-col size-md="2">Teléfono</ion-col>
+        <ion-col size-md="2">Asignaciones</ion-col>
+        <ion-col size-md="1">Estado</ion-col>
+        <ion-col size-md="1" class="text-right">Acciones</ion-col>
+      </ion-row>
+
+      <ion-row *ngFor="let p of view" class="table table__row" align-items-center>
+        <ion-col size="12" size-md="4" class="cell name">
+          <div class="avatar">{{ (p.first_name | slice:0:1) }}{{ (p.last_name | slice:0:1) }}</div>
+          <div class="stack">
+            <div class="name__title">{{ p.last_name }} {{ p.first_name }}</div>
+            <div class="name__meta">{{ p.phone || '—' }}</div>
+          </div>
+        </ion-col>
+        <ion-col size="6" size-md="2" class="cell">{{ p.gender || '—' }}</ion-col>
+        <ion-col size="6" size-md="2" class="cell">{{ p.phone || '—' }}</ion-col>
+        <ion-col size="12" size-md="2" class="cell">
+          <div class="chips" *ngIf="p.privileges.length">
+            <ion-chip *ngFor="let pr of p.privileges" class="jw-chip">
+              <span>{{ pr.name }}</span>
+            </ion-chip>
+          </div>
+        </ion-col>
+        <ion-col size="6" size-md="1" class="cell">
+          <ion-badge *ngIf="p.is_active" class="jw-badge success">Activo</ion-badge>
+          <ion-badge *ngIf="!p.is_active" class="jw-badge muted">Inactivo</ion-badge>
+        </ion-col>
+        <ion-col size="6" size-md="1" class="cell text-right">
+          <ion-buttons>
+            <ion-button fill="clear" color="medium">
+              <ion-icon name="create-outline"></ion-icon>
+            </ion-button>
+            <ion-button fill="clear" color="danger">
+              <ion-icon name="trash-outline"></ion-icon>
+            </ion-button>
+          </ion-buttons>
+        </ion-col>
+      </ion-row>
+
+      <div class="state" *ngIf="view.length === 0">
+        <ion-text><p>No hay participantes.</p></ion-text>
+      </div>
+
+      <div class="foot" *ngIf="view.length > 0">
+        Mostrando {{ view.length }} de {{ all.length }} participantes
+      </div>
+    </ng-container>
+  </ion-grid>
+</ion-content>

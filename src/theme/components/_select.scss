@@ -1,0 +1,205 @@
+@use "../utils/colors" as *;
+
+// Select Atom
+.jw-select {
+  --background: #{$jw-main-color-white};
+  --color: #{$jw-main-color-black};
+  --placeholder-color: #{$jw-color-gray-8};
+  --placeholder-opacity: 0.7;
+  --border-radius: 10px;
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --highlight-height: 0;
+  --highlight-color-focused: transparent;
+  --highlight-color-valid: transparent;
+  --highlight-color-invalid: transparent;
+
+  border: 2px solid #{$jw-color-gray-3};
+  border-radius: 10px;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+  width: 100%;
+  min-height: 44px;
+
+  // Shadow parts para el texto
+  &::part(text) {
+    color: #{$jw-main-color-black} !important;
+  }
+
+  &::part(container) {
+    padding: 12px 16px;
+  }
+
+  &::part(icon) {
+    color: #{$jw-color-gray-8};
+  }
+
+  // Ocultar la línea de highlight
+  .select-highlight {
+    display: none;
+  }
+
+  // Container del select
+  .select-wrapper {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+  }
+
+  // Texto/placeholder alineado a la izquierda
+  .select-wrapper-inner {
+    flex: 1;
+    text-align: left;
+    color: #{$jw-main-color-black} !important;
+  }
+
+  // Texto seleccionado también en negro
+  .select-text {
+    color: #{$jw-main-color-black} !important;
+  }
+
+  .select-placeholder {
+    color: #{$jw-color-gray-8};
+    opacity: 0.7;
+  }
+
+  // Ícono alineado a la derecha
+  .select-icon {
+    margin-left: auto;
+    color: #{$jw-color-gray-8};
+  }
+
+  // Estado focused/active
+  &.ion-focused,
+  &:focus-within,
+  &.select-expanded {
+    border-color: #{$jw-color-purple-7};
+
+    &::part(icon) {
+      color: #{$jw-color-purple-7};
+    }
+
+    .select-icon {
+      color: #{$jw-color-purple-7};
+    }
+  }
+
+  // Hover
+  &:hover:not(.ion-focused) {
+    border-color: #{$jw-color-purple-3};
+  }
+
+  // Disabled
+  &.ion-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  // Invalid state - solo background rojo, sin línea
+  &.ion-invalid.ion-touched {
+    --background: #{$jw-red-05};
+
+    .select-highlight {
+      display: none;
+    }
+
+    &.ion-focused {
+      border-color: #{$jw-color-purple-7};
+    }
+  }
+
+  // Valid state - sin línea verde
+  &.ion-valid {
+    .select-highlight {
+      display: none;
+    }
+  }
+}
+
+// Estilos globales para el popover del select
+ion-select-popover,
+.sc-ion-select-popover-md-h {
+  --background: #{$jw-main-color-white};
+  --width: 100%;
+
+  &::part(backdrop) {
+    background: rgba(0, 0, 0, 0.2);
+  }
+
+  &::part(content) {
+    background: #{$jw-main-color-white};
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  }
+
+  ion-list,
+  ion-list.sc-ion-select-popover-md {
+    padding: 8px 0;
+    background: #{$jw-main-color-white};
+
+    ion-radio-group,
+    ion-radio-group.sc-ion-select-popover-md {
+      background: #{$jw-main-color-white};
+
+      ion-item.select-interface-option,
+      ion-item.sc-ion-select-popover-md {
+        --background: #{$jw-main-color-white};
+        --color: #{$jw-main-color-black};
+        --border-color: transparent;
+        --padding-start: 16px;
+        --padding-end: 16px;
+        --background-focused: #{$jw-color-purple-9};
+        --background-hover: #{$jw-color-purple-9};
+        --background-hover-opacity: 1;
+        font-size: 14px;
+        cursor: pointer;
+
+        ion-radio {
+          color: #{$jw-main-color-black};
+        }
+
+        // Hover - fondo morado oscuro con texto blanco
+        &:hover,
+        &.ion-focused {
+          --background: #{$jw-color-purple-9};
+          --background-hover: #{$jw-color-purple-9};
+          --color: #{$jw-main-color-white};
+
+          ion-radio {
+            --color: #{$jw-main-color-white};
+            color: #{$jw-main-color-black};
+          }
+        }
+
+        // Item seleccionado - fondo morado claro con texto morado oscuro
+        &.item-radio-checked,
+        &.item-radio-checked.sc-ion-select-popover-md,
+        &:has(ion-radio[aria-checked="true"]) {
+          --background: rgba(113, 87, 153, 0.15) !important;
+          --background-focused: #{$jw-color-purple-9};
+          --background-hover: #{$jw-color-purple-9};
+          --background-hover-opacity: 1;
+          --color: #{$jw-color-purple-7};
+          font-weight: 500;
+
+          ion-radio {
+            --color: #{$jw-color-purple-7};
+            --color-checked: #{$jw-color-purple-7};
+          }
+
+          // Cuando el item seleccionado recibe hover
+          &:hover,
+          &.ion-focused {
+            --background: #{$jw-color-purple-9} !important;
+            --color: #{$jw-main-color-black};
+
+            ion-radio {
+              --color: #{$jw-main-color-black};
+              color: #{$jw-main-color-black};
+            }
+          }
+        }
+      }
+    }
+  }
+}

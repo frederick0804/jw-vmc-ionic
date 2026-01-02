@@ -1,0 +1,424 @@
+/** CSS Typography **/
+/**
+* heading typography
+* [description]
+ * Heading 1: 28px
+ * Heading 2: 24px
+ * Heading 3: 22px
+ * Heading 4: 20px
+ * Heading 5: 18px
+ * Heading 6: 14px
+**/
+
+/* Text Styles  */
+.jw-h1 {
+  font-family: Times;
+  font-size: 36px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-h2 {
+  font-family: Times;
+  font-size: 30px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-h3 {
+  font-family: Times;
+  font-size: 26px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-h4 {
+  font-family: Times;
+  font-size: 22px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-h5 {
+  font-family: Times;
+  font-size: 18px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-h6 {
+  font-family: Times;
+  font-size: 14px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+/** title **/
+
+.jw-title-xl-regular {
+  font-family: Times;
+  font-size: 24px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-title-xl-bold {
+  font-family: Times;
+  font-size: 24px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-title-xl-italic {
+  font-family: Times;
+  font-size: 24px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-title-lg-regular {
+  font-family: Times;
+  font-size: 22px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-title-lg-bold {
+  font-family: Times;
+  font-size: 22px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-title-lg-italic {
+  font-family: Times;
+  font-size: 22px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-title-md-regular {
+  font-family: Times;
+  font-size: 20px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-title-md-bold {
+  font-family: Times;
+  font-size: 20px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-title-md-italic {
+  font-family: Times;
+  font-size: 20px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-title-sm-regular {
+  font-family: Times;
+  font-size: 18px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-title-sm-bold {
+  font-family: Times;
+  font-size: 18px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-title-sm-italic {
+  font-family: Times;
+  font-size: 18px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-title-xs-regular {
+  font-family: Times;
+  font-size: 16px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-title-xs-bold {
+  font-family: Times;
+  font-size: 16px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-title-xs-italic {
+  font-family: Times;
+  font-size: 16px;
+  line-height: normal;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+/** body **/
+
+.jw-body-xl-bold {
+  font-family: Times;
+  font-size: 20px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-body-xl-regular {
+  font-family: Times;
+  font-size: 20px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-body-xl-italic {
+  font-family: Times;
+  font-size: 20px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-body-lg-regular {
+  font-family: Times;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-body-lg-bold {
+  font-family: Times;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-body-lg-italic {
+  font-family: Times;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-body-md-regular {
+  font-family: Times;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-body-md-bold {
+  font-family: Times;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-body-md-italic {
+  font-family: Times;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-body-sm-bold {
+  font-family: Times;
+  font-size: 12px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-body-sm-regular {
+  font-family: Times;
+  font-size: 12px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-body-sm-italic {
+  font-family: Times;
+  font-size: 12px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-body-xs-bold {
+  font-family: Times;
+  font-size: 10px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-body-xs-regular {
+  font-family: Times;
+  font-size: 10px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-body-xs-italic {
+  font-family: Times;
+  font-size: 10px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+/** action **/
+
+.jw-action-xl-regular {
+  font-family: Times;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-action-xl-bold {
+  font-family: Times;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-action-xl-italic {
+  font-family: Times;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-action-lg-bold {
+  font-family: Times;
+  font-size: 16px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-action-lg-italic {
+  font-family: Times;
+  font-size: 16px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-action-lg-regular {
+  font-family: Times;
+  font-size: 16px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-action-md-regular {
+  font-family: Times;
+  font-size: 14px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-action-md-bold {
+  font-family: Times;
+  font-size: 14px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-action-md-italic {
+  font-family: Times;
+  font-size: 14px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-action-sm-regular {
+  font-family: Times;
+  font-size: 12px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-action-sm-bold {
+  font-family: Times;
+  font-size: 12px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-action-sm-italic {
+  font-family: Times;
+  font-size: 12px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-action-xs-regular {
+  font-family: Times;
+  font-size: 10px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.jw-action-xs-bold {
+  font-family: Times;
+  font-size: 10px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.jw-action-xs-italic {
+  font-family: Times;
+  font-size: 10px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+

@@ -1,0 +1,59 @@
+.nav {
+  --background: var(--jw-color-purple-1);;
+  --border-width: 0;
+  padding: 0.5rem 0;
+  border-bottom: solid 3px rgba(46, 31, 71, 0.05);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: var(--jw-color-purple-4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand__icon ion-icon {
+  color: var(--jw-main-color-white);
+  font-size: 24px;
+}
+
+.brand span {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--jw-color-purple-8);
+}
+
+.nav__links {
+  display: flex;
+  gap: 8px;
+}
+
+.nav__links .link {
+  --color: var(--jw-color-purple-3);
+  text-transform: none;
+  font-weight: 500;
+
+  ion-icon {
+    margin-right: 6px;
+  }
+
+  &:hover {
+    --color: var(--jw-color-purple-4);
+  }
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .nav__links {
+    display: none;
+  }
+}

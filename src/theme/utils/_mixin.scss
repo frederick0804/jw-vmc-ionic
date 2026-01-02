@@ -1,0 +1,133 @@
+@use "colors" as *;
+
+/** ccs generator color ***/
+
+$colors: (
+  // Add colors new to list. The function generate the colors in css
+  "jw-main-color-black": $jw-main-color-black,
+  "jw-main-color-rojo": $jw-main-color-rojo,
+  "jw-main-color-white": $jw-main-color-white,
+
+  //indigo
+  "jw-color-indigo-0":$jw-color-indigo-0,
+  "jw-color-indigo-1":$jw-color-indigo-1,
+  "jw-color-indigo-2":$jw-color-indigo-2,
+  "jw-color-indigo-3":$jw-color-indigo-3,
+  "jw-color-indigo-4":$jw-color-indigo-4,
+  "jw-color-indigo": $jw-color-indigo,
+  "jw-color-indigo-6":$jw-color-indigo-6,
+  "jw-color-indigo-7":$jw-color-indigo-7,
+  "jw-color-indigo-8":$jw-color-indigo-8,
+  "jw-color-indigo-9":$jw-color-indigo-9,
+
+
+  // alterns -blue */
+  "jw-color-blue-1": $jw-color-blue-1,
+  "jw-color-blue-2": $jw-color-blue-2,
+  "jw-color-blue-3": $jw-color-blue-3,
+  "jw-color-blue-4": $jw-color-blue-4,
+  "jw-color-blue-6": $jw-color-blue-6,
+  "jw-color-blue-7": $jw-color-blue-7,
+  "jw-color-blue-8": $jw-color-blue-8,
+  "jw-color-blue-9": $jw-color-blue-9,
+  "jw-color-blue-grey": $jw-color-blue-grey,
+  "jw-color-blue-grey-1": $jw-color-blue-grey-1,
+  "jw-color-blue": $jw-color-blue,
+
+  // alterns - fucsia */
+  "jw-color-fucsia-1": $jw-color-fucsia-1,
+  "jw-color-fucsia-2": $jw-color-fucsia-2,
+  "jw-color-fucsia-3": $jw-color-fucsia-3,
+  "jw-color-fucsia-4": $jw-color-fucsia-4,
+  "jw-color-fucsia-6": $jw-color-fucsia-6,
+  "jw-color-fucsia-7": $jw-color-fucsia-7,
+  "jw-color-fucsia-8": $jw-color-fucsia-8,
+  "jw-color-fucsia-9": $jw-color-fucsia-9,
+  "jw-color-fucsia": $jw-color-fucsia,
+
+  // alterns - green */
+  "jw-color-green-1": $jw-color-green-1,
+  "jw-color-green-2": $jw-color-green-2,
+  "jw-color-green-3": $jw-color-green-3,
+  "jw-color-green-4": $jw-color-green-4,
+  "jw-color-green-05": $jw-color-green-05,
+  "jw-color-green-6": $jw-color-green-6,
+  "jw-color-green-7": $jw-color-green-7,
+  "jw-color-green-8": $jw-color-green-8,
+  "jw-color-green-9": $jw-color-green-9,
+  "jw-color-green": $jw-color-green,
+
+  // alterns -orange  */
+  "jw-color-orange-1": $jw-color-orange-1,
+  "jw-color-orange-2": $jw-color-orange-2,
+  "jw-color-orange-3": $jw-color-orange-3,
+  "jw-color-orange-4": $jw-color-orange-4,
+  "jw-color-orange-6": $jw-color-orange-6,
+  "jw-color-orange-7": $jw-color-orange-7,
+  "jw-color-orange-8": $jw-color-orange-8,
+  "jw-color-orange-9": $jw-color-orange-9,
+  "jw-color-orange": $jw-color-orange,
+
+  // alterns - purple  */
+  "jw-color-purple-1": $jw-color-purple-1,
+  "jw-color-purple-2": $jw-color-purple-2,
+  "jw-color-purple-3": $jw-color-purple-3,
+  "jw-color-purple-4": $jw-color-purple-4,
+  "jw-color-purple-6": $jw-color-purple-6,
+  "jw-color-purple-7": $jw-color-purple-7,
+  "jw-color-purple-8": $jw-color-purple-8,
+  "jw-color-purple-9": $jw-color-purple-9,
+  "jw-color-purple-purple": $jw-color-purple-purple,
+
+  // alterns - teal */
+  "jw-color-teal-1": $jw-color-teal-1,
+  "jw-color-teal-2": $jw-color-teal-2,
+  "jw-color-teal-3": $jw-color-teal-3,
+  "jw-color-teal-4": $jw-color-teal-4,
+  "jw-color-teal-6": $jw-color-teal-6,
+  "jw-color-teal-7": $jw-color-teal-7,
+  "jw-color-teal-8": $jw-color-teal-8,
+  "jw-color-teal-9": $jw-color-teal-9,
+  "jw-color-teal": $jw-color-teal,
+
+  // alterns - yellow  */
+  "jw-color-yellow-1": $jw-color-yellow-1,
+  "jw-color-yellow-2": $jw-color-yellow-2,
+  "jw-color-yellow-3": $jw-color-yellow-3,
+  "jw-color-yellow-4": $jw-color-yellow-4,
+  "jw-color-yellow-6": $jw-color-yellow-6,
+  "jw-color-yellow-7": $jw-color-yellow-7,
+  "jw-color-yellow-8": $jw-color-yellow-8,
+  "jw-color-yellow-9": $jw-color-yellow-9,
+  "jw-color-yellow": $jw-color-yellow,
+
+  // alterns - gray */
+  "jw-gray-dark": $jw-gray-dark,
+  "jw-color-gray-1": $jw-color-gray-1,
+  "jw-color-gray-2": $jw-color-gray-2,
+  "jw-color-gray-3": $jw-color-gray-3,
+  "jw-color-gray-4": $jw-color-gray-4,
+  "jw-color-gray-5": $jw-color-gray-5,
+  "jw-color-gray-6": $jw-color-gray-6,
+  "jw-color-gray-7": $jw-color-gray-7,
+  "jw-color-gray-8": $jw-color-gray-8,
+  "jw-color-gray-9": $jw-color-gray-9,
+  "jw-color-gray-10": $jw-color-gray-10,
+  "jw-color-gray-11": $jw-color-gray-11,
+  "jw-color-gray-12": $jw-color-gray-12,
+  "jw-color-gray-13": $jw-color-gray-13,
+  "jw-color-gray-14": $jw-color-gray-14,
+  "jw-color-gray-15": $jw-color-gray-15,
+  "jw-color-gray-16": $jw-color-gray-16,
+  "jw-color-gray-17": $jw-color-gray-17,
+  "jw-color-gray-18": $jw-color-gray-18,
+  "jw-color-gray-19": $jw-color-gray-19,
+  "jw-color-gray-20": $jw-color-gray-20
+);
+
+@each $color, $valueColor in $colors {
+  //ex. .bp-color-black
+  .#{$color} {
+    color: $valueColor;
+  }
+}

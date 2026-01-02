@@ -1,0 +1,181 @@
+
+
+<ion-content class="jw-bg">
+  <ion-grid fixed class="form-container">
+    <ion-row>
+      <ion-col size="12" size-md="8" offset-md="2" size-lg="6" offset-lg="3">
+        <div class="form-card">
+          <form [formGroup]="form" (ngSubmit)="onSubmit()">
+
+            <!-- Nombre y Apellido -->
+            <ion-row>
+              <ion-col size="12" size-md="6">
+                <div class="form-field">
+                  <label class="form-label">
+                    Nombre <span class="required">*</span>
+                  </label>
+                  <ion-input
+                    class="jw-input"
+                    formControlName="first_name"
+                    placeholder="Ej. Juan"
+                    type="text">
+                  </ion-input>
+                  @if (form.get('first_name')?.touched && firstNameError) {
+                    <div class="error">
+                      {{ firstNameError }}
+                    </div>
+                  }
+                </div>
+              </ion-col>
+              <ion-col size="12" size-md="6">
+                <div class="form-field">
+                  <label class="form-label">
+                    Apellido <span class="required">*</span>
+                  </label>
+                  <ion-input
+                    class="jw-input"
+                    formControlName="last_name"
+                    placeholder="Ej. Pérez"
+                    type="text">
+                  </ion-input>
+                  @if (form.get('last_name')?.touched && lastNameError) {
+                    <div class="error">
+                      {{ lastNameError }}
+                    </div>
+                  }
+                </div>
+              </ion-col>
+            </ion-row>
+
+            <!-- Género -->
+            <div class="form-field">
+              <label class="form-label">
+                Género <span class="required">*</span>
+              </label>
+              <ion-select
+                class="jw-select"
+                formControlName="gender"
+                placeholder="Selecciona el género"
+                interface="popover">
+                <ion-select-option value="H">Hermano</ion-select-option>
+                <ion-select-option value="M">Hermana</ion-select-option>
+              </ion-select>
+              @if (form.get('gender')?.touched && genderError) {
+                <div class="error">
+                  {{ genderError }}
+                </div>
+              }
+            </div>
+
+            <!-- Teléfono -->
+            <div class="form-field">
+              <label class="form-label">Teléfono <span class="required">*</span></label>
+              <ion-input
+                class="jw-input"
+                formControlName="phone"
+                placeholder="Ej. 555-1234"
+                type="tel">
+              </ion-input>
+              @if (form.get('phone')?.touched && phoneError) {
+                <div class="error">
+                  {{ phoneError }}
+                </div>
+              }
+            </div>
+
+            <div class="section-title">Preguntas adicionales</div>
+
+            <!-- Mayor de Edad -->
+            <div class="toggle-field">
+              <div class="toggle-info">
+                <div class="toggle-label">Mayor de Edad</div>
+                <div class="toggle-hint">Indica si el participante es mayor de edad</div>
+              </div>
+              <ion-toggle class="jw-toggle" formControlName="is_adult"></ion-toggle>
+            </div>
+
+            <!-- Observaciones Toggle -->
+            <div class="toggle-field">
+              <div class="toggle-info">
+                <div class="toggle-label">¿Tienes observaciones del participante?</div>
+                <div class="toggle-hint">Actívalo si quieres escribir alguna nota</div>
+              </div>
+              <ion-toggle class="jw-toggle" formControlName="has_notes"></ion-toggle>
+            </div>
+
+            <!-- Observaciones -->
+            @if (form.get('has_notes')?.value) {
+              <div class="form-field">
+                <label class="form-label">Observaciones</label>
+                <ion-textarea
+                  class="form-textarea"
+                  formControlName="notes"
+                  placeholder="Notas adicionales sobre el participante..."
+                  rows="4"
+                  auto-grow="true">
+                </ion-textarea>
+              </div>
+            }
+
+            <!-- Tipos de Asignación -->
+            <div class="form-field">
+              <label class="form-label">
+                Tipos de Asignación <span class="required">*</span>
+              </label>
+              <p class="form-hint">Selecciona los tipos de asignaciones que puede realizar</p>
+
+              <div class="checkbox-group">
+                <ion-row>
+                  @for (type of assignmentTypes; track type.id) {
+                    <ion-col size="12" size-md="6">
+                      <ion-checkbox
+                        class="jw-checkbox"
+                        labelPlacement="end"
+                        [checked]="isAssignmentChecked(type.id)"
+                        (ionChange)="onAssignmentChange(type.id, $event)">
+                        {{ type.label }}
+                      </ion-checkbox>
+                    </ion-col>
+                  }
+                </ion-row>
+              </div>
+
+              @if (form.get('assignment_types')?.touched && assignmentTypesError) {
+                <div class="error">
+                  {{ assignmentTypesError }}
+                </div>
+              }
+            </div>
+
+            <!-- Error general -->
+            @if (errorMsg) {
+              <div class="error-msg">
+                <ion-text color="danger">{{ errorMsg }}</ion-text>
+              </div>
+            }
+
+            <!-- Botones -->
+            <div class="form-actions">
+              <ion-button
+                class="jw-btn-outline"
+                expand="block"
+                type="button"
+                (click)="onCancel()"
+                [disabled]="loading">
+                Cancelar
+              </ion-button>
+              <ion-button
+                class="jw-btn-solid"
+                expand="block"
+                type="submit"
+                [disabled]="loading">
+                <ion-icon name="add" slot="start"></ion-icon>
+                {{ loading ? 'Guardando...' : 'AGREGAR PARTICIPANTE' }}
+              </ion-button>
+            </div>
+          </form>
+        </div>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>

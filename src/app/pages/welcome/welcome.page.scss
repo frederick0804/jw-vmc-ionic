@@ -1,0 +1,142 @@
+.bg {
+  --background: var(--jw-color-purple-1);
+  min-height: 100vh;
+}
+
+/* Main Content */
+.wrap {
+  max-width: 1200px;
+  padding: 120px 1rem 3rem;
+}
+
+.hero__left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.hero__right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.kicker {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--jw-color-purple-4);
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin: 0 0 0.5rem 0;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--jw-color-purple-8);
+  line-height: 1.1;
+  margin: 0 0 1rem 0;
+}
+
+.accent {
+  color: var(--jw-color-purple-4);
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  color: var(--jw-color-purple-3);
+  line-height: 1.6;
+  margin: 0 0 1.5rem 0;
+}
+
+.quote {
+  color: var(--jw-color-purple-3);
+  border-left: 4px solid var(--jw-color-purple-4);
+  padding-left: 1rem;
+  font-style: italic;
+  margin: 0 0 2rem 0;
+}
+
+.cta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cta__btn {
+  --background: var(--jw-color-purple-4);
+  --background-hover: var(--jw-color-purple-6);
+  --box-shadow: 0 8px 20px rgba(109, 82, 151, 0.25);
+  --color: var(--jw-main-color-white);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  height: 56px;
+  border-radius: 8px;
+}
+
+.hint {
+  font-size: 0.875rem;
+  color: var(--jw-color-purple-3);
+  text-align: center;
+  margin: 0;
+}
+
+/* Preview Card */
+.hero__right {
+  display: flex;
+  justify-content: center;
+}
+
+.preview {
+  background: var(--jw-main-color-white);
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(46, 31, 71, 0.12);
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px 12px 0 0;
+  }
+
+  ion-card-content {
+    padding: 1.5rem;
+  }
+}
+
+.preview__caption {
+  font-size: 0.875rem;
+  color: var(--jw-color-purple-3);
+  text-align: center;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .nav__links {
+    display: none;
+  }
+
+  .title {
+    font-size: 2.25rem;
+  }
+
+  .hero {
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .title {
+    font-size: 1.875rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+}
+

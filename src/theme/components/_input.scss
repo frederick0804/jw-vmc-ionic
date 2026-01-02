@@ -1,0 +1,56 @@
+@use "../utils/colors" as *;
+
+// Input Atom
+.jw-input {
+  --background: #{$jw-main-color-white};
+  --color: #{$jw-main-color-black};
+  --placeholder-color: #{$jw-color-gray-8};
+  --placeholder-opacity: 0.7;
+  --border-radius: 10px;
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --highlight-color: none;
+
+  border: 2px solid #{$jw-color-gray-3};
+  border-radius: 10px;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+
+  &::part(native) {
+    padding: 12px 16px;
+    color: #{$jw-main-color-black};
+  }
+
+  // Estado focused/active
+  &.ion-focused,
+  &:focus-within {
+    border-color: #{$jw-color-purple-7};
+    --highlight-color: none;
+  }
+
+  // Hover
+  &:hover:not(.ion-focused) {
+    border-color: #{$jw-color-purple-3};
+  }
+
+  // Disabled
+  &.ion-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  // Invalid state - solo background rojo
+  &.ion-invalid.ion-touched {
+    --background: #{$jw-red-05};
+    --highlight-color: none;
+
+    &.ion-focused {
+      border-color: #{$jw-color-purple-7};
+    }
+  }
+
+  // Valid state - comportamiento normal
+  &.ion-valid {
+    --highlight-color: none;
+  }
+}

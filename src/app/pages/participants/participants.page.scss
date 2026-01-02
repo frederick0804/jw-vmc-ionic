@@ -1,0 +1,80 @@
+.jw-bg {
+  --background: var(--jw-color-purple-1);
+}
+
+.page {
+  padding: 120px 8px 64px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding-top: 90px;
+  }
+}
+
+.page__head {
+  margin-bottom: 24px;
+  padding-top: 8px;
+}
+.title { color: var(--jw-color-purple-8); font-weight: 800; margin: 0 0 6px; }
+.subtitle { color: var(--jw-color-purple-3); margin: 0; }
+
+.head__actions { display: flex; align-items: center; }
+.add-btn {
+  --background: var(--jw-color-purple-4);
+  --box-shadow: 0 12px 24px rgba(109,82,151,.22);
+}
+
+.search {
+  --background: rgba(255,255,255,.7);
+  --placeholder-color: var(--jw-color-purple-3);
+  --color: var(--jw-color-purple-8);
+  --icon-color: var(--jw-color-purple-6);
+  --border-radius: 14px;
+}
+
+/* Table */
+.table {
+  --ion-grid-padding: 0;
+  background: rgba(255,255,255,.72);
+  border: 1px solid rgba(46,31,71,.08);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin: 8px 0;
+}
+.table__head {
+  background: rgba(255,255,255,.9);
+  box-shadow: 0 8px 16px rgba(46,31,71,.06);
+  color: var(--jw-color-purple-3);
+  font-weight: 700;
+}
+.table__row { align-items: center; box-shadow: 0 4px 10px rgba(46,31,71,.06); }
+.cell { color: var(--jw-color-purple-8); }
+.text-right { text-align: right; }
+.hide-sm { display: none; }
+@media (min-width: 768px) { .hide-sm { display: block; } }
+
+.avatar {
+  width: 40px; height: 40px; border-radius: 999px;
+  background: rgba(109,82,151,.15); color: var(--jw-color-purple-6);
+  display:flex; align-items:center; justify-content:center; font-weight: 800;
+  margin-right: 12px;
+}
+.name { display: flex; align-items: center; }
+.stack { display: grid; gap: 4px; }
+.name__title { font-weight: 800; color: var(--jw-color-purple-8); }
+.name__meta { color: var(--jw-color-purple-3); font-size: 12px; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.jw-chip { height: 26px; --background: rgba(109,82,151,.12); color: var(--jw-color-purple-6); font-weight:700; }
+
+.jw-badge { border-radius: 999px; padding: 6px 10px; font-weight: 800; }
+.jw-badge.success { background: rgba(25,118,24,.14); color:#197618; }
+.jw-badge.muted { background: rgba(136,124,154,.18); color: var(--jw-color-purple-3); }
+
+.state { padding: 22px 16px; display: grid; gap: 10px; justify-items: center; opacity: .9; }
+.state.error { justify-items: start; }
+
+.foot { color: var(--jw-color-purple-3); text-align: center; margin-top: 8px; }

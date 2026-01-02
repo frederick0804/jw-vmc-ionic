@@ -1,0 +1,23 @@
+.app-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: var(--jw-color-purple-1);
+  box-shadow: 0 2px 8px rgba(46, 31, 71, 0.08);
+}
+
+.app-content {
+  padding-top: 100px; // Más espacio para el navbar
+
+  ion-content {
+    --padding-top: 20px;
+  }
+}
+
+@media (max-width: 991px) {
+  .app-content {
+    padding-top: 80px; // Menos padding en móvil
+  }
+}
